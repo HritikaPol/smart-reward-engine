@@ -1,0 +1,20 @@
+# Smart Reward & Eligibility Engine
+
+## Description
+This is a logic-based Python mini project built using only while loops and conditional statements.
+It simulates a reward calculation engine with multiple eligibility rules and a strict upper limit.
+
+## Concepts Used
+- while loops
+- if / elif / else
+- logical operators (and, or)
+- accumulator variables
+- branch-dependent look-ahead logic
+- loop safety (no infinite loops)
+
+## Why This Project?
+This project focuses on mastering Python control flow and correctness before using advanced constructs like for-loops or functions.
+
+## How to Run
+```bash
+python main.py
